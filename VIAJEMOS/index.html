@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agencia de viajes - Viajemos">
+    <title>Viajemos - Inicio</title>
+    <link rel="icon" href="LogoMC.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <!-- ====== Encabezado principal ====== -->
+    <header class="main-header">
+        <div class="brand">
+            <a href="index.html" class="brand-link">
+                <img src="LogoMC.jpeg" alt="Logo de Viajemos" class="brand-logo">
+                <span class="brand-name">Viajemos</span>
+            </a>
+        </div>
+
+        <div class="top-links">
+            <div class="link-item">
+                <img src="phone.svg" alt="Teléfono">
+                <span>3672144</span>
+            </div>
+            <div class="link-item">
+                <img src="briefcase.svg" alt="Empresas">
+                <span>Viajes para empresas</span>
+            </div>
+            <div class="link-item">
+                <img src="world-search.svg" alt="Agencias">
+                <span>Agencias de viajes</span>
+            </div>
+            <div class="link-item">
+                <span>Abre tu franquicia</span>
+            </div>
+            <div class="link-item">
+                <img src="profile.svg" alt="Cuenta de usuario">
+                <span>Mi cuenta</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====== Barra de navegación ====== -->
+    <nav class="main-nav" aria-label="Menú principal">
+        <button class="btn-exclusivos">
+            Exclusivos <img src="apps.svg" alt="Descuentos exclusivos">
+        </button>
+        <ul class="nav-menu">
+            <li><a href="destinos.html">Destinos</a></li>
+            <li><a href="hoteles.html">Hoteles</a></li>
+            <li><a href="vuelo-hotel.html">Vuelo + Hotel</a></li>
+            <li><a href="cruceros.html">Cruceros</a></li>
+            <li><a href="parques-tematicos.html">Parques Temáticos</a></li>
+            <li><a href="escapadas.html">Escapadas</a></li>
+            <li><a href="ofertas.html">Ofertas</a></li>
+            <li><a href="grupos.html">Grupos</a></li>
+        </ul>
+    </nav>
+
+    <!-- ====== Sección principal (Hero) ====== -->
+    <main class="hero">
+        <div class="hero-content">
+            <div class="hero-text left-text">
+                <h1>Vive la tranquilidad de viajar sin preocupaciones</h1>
+            </div>
+
+            <div class="hero-image">
+                <img src="Maleta JV.png" alt="Maleta de viaje" class="maleta-img">
+            </div>
+
+            <div class="hero-text right-text">
+                <h2>Financiación a tu medida</h2>
+                <p><strong>Paga tus vacaciones</strong> hasta en 12 plazos.</p>
+                <button class="btn-primary">Cómodo y sin sorpresas</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ====== Buscador de viajes ====== -->
+    <section class="search-box">
+        <table class="tabs-table">
+            <tr>
+                <td class="tab active" data-tab="paquetes">Paquetes Vacacionales</td>
+                <td class="tab" data-tab="hoteles">Hoteles</td>
+                <td class="tab" data-tab="circuitos">Circuitos y Grandes Viajes</td>
+                <td class="tab" data-tab="vuelo-hotel">Vuelo + Hotel</td>
+            </tr>
+        </table>
+
+        <div class="tab-content">
+            <div class="tab-pane active" id="paquetes">
+                <form class="fields">
+                    <div class="field">
+                        <label for="destino">Destino</label>
+                        <input id="destino" type="text" placeholder="Selecciona tu destino">
+                    </div>
+                    <div class="field">
+                        <label for="origen">Origen</label>
+                        <input id="origen" type="text" placeholder="Selecciona tu origen">
+                    </div>
+                    <div class="field">
+                        <label for="fecha">Fechas</label>
+                        <input id="fecha" type="date">
+                    </div>
+                    <div class="field">
+                        <label for="habitacion">Habitación</label>
+                        <select id="habitacion">
+                            <option>2 Adultos en 1 habitación</option>
+                            <option>1 Adulto</option>
+                            <option>3 Adultos</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <button class="btn-buscar">Buscar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Formularios personalizados ====== -->
+    <section class="forms-section">
+        <h2 class="section-title">¡Personaliza tu experiencia!</h2>
+        <div class="forms-container">
+            <!-- Formulario de Reserva -->
+            <div class="form-card">
+                <h3>Reserva tu Viaje</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="res-destino">Destino:</label>
+                        <input type="text" id="res-destino" placeholder="Ej. Cartagena" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-fecha">Fecha:</label>
+                        <input type="date" id="res-fecha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-personas">Personas:</label>
+                        <input type="number" id="res-personas" min="1" max="10" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Reservar</button>
+                </form>
+            </div>
+
+            <!-- Formulario de Contacto -->
+            <div class="form-card">
+                <h3>Contáctanos</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="con-nombre">Nombre:</label>
+                        <input type="text" id="con-nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="con-email">Email:</label>
+                        <input type="email" id="con-email" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="con-mensaje">Mensaje:</label>
+                        <textarea id="con-mensaje" placeholder="Escribe tu mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar</button>
+                </form>
+            </div>
+
+            <!-- Formulario de Suscripción -->
+            <div class="form-card">
+                <h3>Suscríbete</h3>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="sus-email">Email:</label>
+                        <input type="email" id="sus-email" placeholder="tu@email.com" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Pie de página ====== -->
+    <footer class="main-footer">
+        <div class="footer-columns">
+            <div class="footer-column">
+                <ul>
+                    <li><h3>SOBRE NOSOTROS</h3></li>
+                    <li>Agencias de viajes</li>
+                    <li>Ávoris</li>
+                    <li>Ávoris Integra</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <ul>
+                    <li><h3>SOPORTE</h3></li>
+                    <li>Notas importantes</li>
+                    <li>Atención al cliente</li>
+                    <li>Ayuda</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="social-card">
+            <h3>¡Visitanos!</h3>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/"><img src="facebook.png" alt="Facebook"></a>
+                <a href="https://www.instagram.com/"><img src="instagram.png" alt="Instagram"></a>
+                <a href="https://www.linkedin.com/"><img src="linkedin.png" alt="LinkedIn"></a>
+            </div>
+        </div>
+    </footer>
+    <div class="footer-bottom">
+  © 2025 Viajemos — Todos los derechos reservados.
+</div>
+
+</body>
+</html>
